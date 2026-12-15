@@ -1,0 +1,12 @@
+filter,noise,ms,psnr,ssim
+bilateral,kind=gauss sigma=20,31.7863,31.1199,0.8183
+blur3,kind=gauss sigma=20,0.4111,29.757,0.7443
+blur5,kind=gauss sigma=20,0.5054,29.515,0.7903
+blur7,kind=gauss sigma=20,0.8118,28.2524,0.7678
+gauss3,kind=gauss sigma=20,0.797,29.5961,0.7248
+gauss5,kind=gauss sigma=20,0.764,30.4478,0.7919
+gauss7,kind=gauss sigma=20,1.0399,30.227,0.8176
+median3,kind=gauss sigma=20,0.4496,28.5166,0.6744
+median5,kind=gauss sigma=20,2.2202,29.4458,0.7578
+median7,kind=gauss sigma=20,36.7606,28.8474,0.7612
+none,kind=gauss sigma=20,0.0028,22.4171,0.3805
