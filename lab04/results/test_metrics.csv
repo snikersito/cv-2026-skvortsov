@@ -1,0 +1,13 @@
+class,precision,recall,f1,support,model
+Abyssinian,0.931,0.931,0.931,29.0,baseline
+Bengal,0.9259,0.9259,0.9259,27.0,baseline
+japanese_chin,1.0,1.0,1.0,28.0,baseline
+pug,1.0,1.0,1.0,31.0,baseline
+macro,0.9642,0.9642,0.9642,115.0,baseline
+accuracy,0.9652,0.9652,0.9652,115.0,baseline
+Abyssinian,0.9032,0.9655,0.9333,29.0,all_1e-3_aug
+Bengal,0.96,0.8889,0.9231,27.0,all_1e-3_aug
+japanese_chin,1.0,1.0,1.0,28.0,all_1e-3_aug
+pug,1.0,1.0,1.0,31.0,all_1e-3_aug
+macro,0.9658,0.9636,0.9641,115.0,all_1e-3_aug
+accuracy,0.9652,0.9652,0.9652,115.0,all_1e-3_aug
